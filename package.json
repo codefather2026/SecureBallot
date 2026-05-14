@@ -1,0 +1,20 @@
+{
+  "name": "secureballot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Decentralized governance and voting platform starter monorepo.",
+  "workspaces": [
+    "smart-contract",
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "test": "npm run test -w smart-contract",
+    "lint": "npm run lint -w backend && npm run lint -w frontend",
+    "dev:backend": "npm run dev -w backend",
+    "dev:frontend": "npm run dev -w frontend"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
